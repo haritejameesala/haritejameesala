@@ -1,144 +1,145 @@
-<h1 align="center">Hi 👋, I'm Hariteja Meesala</h1>
+<div align="center">
 
-<h3 align="center">
-Machine Learning Engineer | NLP • LLMs • RAG Systems • Applied AI
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2563EB&height=220&section=header&text=Hariteja%20Meesala&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Machine%20Learning%20Engineer%20%7C%20NLP%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG%20Systems&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/haritejameesala">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/haritejameesala">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="mailto:haritejameesala@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=850&lines=Building+end-to-end+AI+applications;NLP+%E2%80%A2+LLMs+%E2%80%A2+RAG+Pipelines+%E2%80%A2+Production+ML;B.Tech+CSE+%40+NIT+Tiruchirappalli;Turning+raw+data+into+intelligent+systems" alt="Typing SVG" />
+
+<p>
+  <a href="https://www.linkedin.com/in/haritejameesala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:haritejameesala@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/haritejameesala"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /></a>
+  <img src="https://komarev.com/ghpvc/?username=haritejameesala&label=Profile%20Views&color=6D28D9&style=for-the-badge" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=800&lines=Machine+Learning+Engineer;Building+AI+Applications;NLP+%7C+LLMs+%7C+RAG+Systems;FastAPI+%7C+PyTorch+%7C+CatBoost;Turning+Data+into+Intelligent+Solutions" />
-</p>
+</div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="750" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=haritejameesala&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
-</p>
-
----
+<br/>
 
 ## 👨‍💻 About Me
 
 ```python
 hariteja = {
+    "role": "Machine Learning Engineer (in training)",
     "education": "B.Tech CSE, NIT Tiruchirappalli",
     "focus": [
-        "Machine Learning",
-        "Deep Learning",
-        "Natural Language Processing",
-        "Large Language Models",
-        "Retrieval-Augmented Generation"
+        "Machine Learning", "Deep Learning",
+        "Natural Language Processing", "Large Language Models",
+        "Retrieval-Augmented Generation (RAG)"
     ],
     "currently_building": [
-        "LLM Applications",
-        "RAG Pipelines",
-        "Production ML Systems"
-    ]
+        "LLM-powered applications",
+        "Production-grade RAG pipelines",
+        "End-to-end ML systems with FastAPI"
+    ],
+    "open_to": ["AI/ML internships", "Research collaborations", "Open-source contributions"]
 }
 ```
 
-- 🎓 Computer Science and Engineering undergraduate at **NIT Tiruchirappalli**
-- 🤖 Passionate about **Machine Learning, Deep Learning, NLP, and Generative AI**
-- 🚀 Building end-to-end AI applications using **PyTorch, FastAPI, LangChain, FAISS, and CatBoost**
-- 📊 Interested in solving real-world problems through data-driven solutions
-- 🌱 Continuously learning and exploring modern AI systems
-- 🤝 Open to collaborating on impactful AI and ML projects
+- 🎓 CSE undergraduate at **NIT Tiruchirappalli**
+- 🤖 Deeply interested in **Machine Learning, Deep Learning, NLP & Generative AI**
+- 🚀 Building end-to-end AI applications with **PyTorch, FastAPI, LangChain, FAISS & CatBoost**
+- 📊 Enjoy turning messy real-world data into working, deployable models
+- 🌱 Currently deep-diving into RAG architectures and LLM application design
+- 🤝 Open to collaborating on impactful AI/ML projects — reach out anytime!
 
----
+<br/>
 
 ## 🛠️ Tech Stack
 
-### Languages & Libraries
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github" />
-</p>
+**Languages & Core Tools**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,docker&theme=dark" />
 
-### AI & Backend
+**Data & Modeling**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-</p>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logo=&logoColor=black" />
 
----
+**AI Applications & Backend**
 
-## 🚀 Featured Projects
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/FAISS-4677DF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
 
-| Project | Description |
-|----------|-------------|
-| **[SEC 10-K Risk Classification](https://github.com/haritejameesala/sec-10k-risk-classification)** | End-to-end NLP classification pipeline for categorizing SEC 10-K filings into risk levels using CatBoost, custom feature engineering, evaluation pipelines, and FastAPI deployment. |
-| **[AskMyPDF](https://github.com/haritejameesala/AskMyPDF-spider-applied-ml-task-)** | Retrieval-Augmented Generation system enabling natural language interaction with PDF documents through vector search and LLMs. |
-| **[Spider ML Task 1](https://github.com/haritejameesala/spider_ml_task_1)** | Fashion-MNIST classification and RAG-powered research paper chatbot built using PyTorch and LangChain. |
-| **[California Housing Price Prediction](https://github.com/haritejameesala/California-Housing-Price-Prediction)** | Regression modeling with feature engineering, preprocessing, model selection, and hyperparameter optimization. |
-| **[Income Prediction](https://github.com/haritejameesala/INCOME-PREDICTION)** | Machine learning classification pipeline using feature engineering and ensemble learning techniques. |
+</div>
 
----
+<br/>
 
-## 📈 GitHub Statistics
+## 🚀 Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haritejameesala&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=haritejameesala&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+### 📊 [SEC 10-K Filing Risk Classifier](https://github.com/haritejameesala/sec-10k-risk-classification)
+An end-to-end NLP pipeline that reads real SEC 10-K corporate filings and classifies their disclosed risk factors into risk-severity levels. Includes custom text feature engineering, a tuned CatBoost classifier, a full evaluation pipeline (precision/recall/F1, confusion matrices), and a FastAPI service for serving predictions.
+<br/>`Python` · `CatBoost` · `NLP` · `FastAPI` · `Scikit-learn`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haritejameesala&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+### 📄 [AskMyPDF — Chat With Your Documents](https://github.com/haritejameesala/AskMyPDF-spider-applied-ml-task-)
+A Retrieval-Augmented Generation (RAG) application that lets users ask natural-language questions and get grounded answers directly from PDF documents. Documents are chunked, embedded with HuggingFace sentence embeddings, indexed in FAISS for vector search, and queried through a Groq-hosted LLM — all served via a FastAPI backend.
+<br/>`Python` · `FastAPI` · `LangChain` · `FAISS` · `HuggingFace` · `Groq LLM`
 
----
+### 🧠 [Vision + RAG Suite — Fashion Classifier & Research Paper Chatbot](https://github.com/haritejameesala/spider_ml_task_1)
+A two-part deep learning submission: (1) a PyTorch convolutional classifier trained on Fashion-MNIST with full accuracy/loss visualization, and (2) a RAG-based chatbot that answers questions over research papers using LangChain, combining computer vision and applied LLM retrieval in one project.
+<br/>`Python` · `PyTorch` · `LangChain` · `RAG` · `Computer Vision`
+
+### 🖼️ [Fashion-MNIST Deep Learning & Autoencoder](https://github.com/haritejameesala/Spider_ML_Base_Task-1)
+Neural network training on the Fashion-MNIST dataset from scratch in PyTorch — covering model architecture design, training/validation loops, accuracy & loss visualization, model checkpointing, test-set predictions, and a follow-up autoencoder built for image reconstruction and feature compression experiments.
+<br/>`Python` · `PyTorch` · `Deep Learning` · `Autoencoders`
+
+### 🏠 [California Housing Price Predictor](https://github.com/haritejameesala/California-Housing-Price-Prediction)
+A regression project predicting California housing prices using Linear Regression and Random Forest Regression. Covers the full ML workflow: data cleaning, feature engineering, preprocessing pipelines, model comparison, and hyperparameter tuning with GridSearchCV.
+<br/>`Python` · `Scikit-learn` · `Regression` · `GridSearchCV`
+
+### 💰 [Adult Income Classification Model](https://github.com/haritejameesala/INCOME-PREDICTION)
+A machine learning classification project on the Adult Income (Census) dataset, using a Random Forest Classifier with thorough preprocessing, feature engineering, hyperparameter tuning via GridSearchCV, and detailed performance evaluation.
+<br/>`Python` · `Scikit-learn` · `Random Forest` · `Classification`
+
+### 📈 [Regression & Regularization Study](https://github.com/haritejameesala/Spider_ML_Task_0)
+A foundational project exploring regression modeling and regularization techniques (Ridge/Lasso-style penalties) — built to understand bias-variance tradeoffs, overfitting control, and how regularization strength affects model generalization.
+<br/>`Python` · `Regression` · `Regularization`
+
+<br/>
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=haritejameesala&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=haritejameesala&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haritejameesala&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=haritejameesala&theme=tokyo-night&hide_border=true" width="90%"/>
+
+</div>
+
+<br/>
 
 ## 🎯 Currently Working On
 
-- Large Language Model (LLM) Applications
-- Retrieval-Augmented Generation (RAG) Systems
-- Production-Ready FastAPI Services
-- Deep Learning with PyTorch
-- End-to-End Machine Learning Pipelines
+- 🔗 Large Language Model (LLM) applications
+- 🔎 Retrieval-Augmented Generation (RAG) systems
+- ⚙️ Production-ready FastAPI services for ML models
+- 🧬 Deep learning with PyTorch
+- 🔁 End-to-end machine learning pipelines, from raw data to deployment
 
----
+<br/>
 
-## 📫 Connect With Me
+## 📫 Let's Connect
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/haritejameesala">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:haritejameesala@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  📧 <strong>haritejameesala@gmail.com</strong><br>
-  🔗 <strong>linkedin.com/in/haritejameesala</strong>
-</p>
+<a href="https://www.linkedin.com/in/haritejameesala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:haritejameesala@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
----
+📧 **haritejameesala@gmail.com** · 🔗 **linkedin.com/in/haritejameesala**
 
-<p align="center">
-  <i>Building scalable AI systems and transforming data into intelligent solutions.</i>
-</p>
+<i>Building scalable AI systems and transforming data into intelligent solutions.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:6D28D9&height=100&section=footer" width="100%"/>
+
+</div>
