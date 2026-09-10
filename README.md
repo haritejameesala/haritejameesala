@@ -67,12 +67,35 @@ hariteja = {
 <img src="https://img.shields.io/badge/FAISS-4677DF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Composio-000000?style=for-the-badge" />
+
+**Web, Automation & Data Extraction**
+
+<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Requests-000000?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Web%20Automation-FF6F00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
 
 </div>
 
 <br/>
 
 ## 🚀 Projects
+
+### 🔬 [Hybrid RAG Pipeline with Benchmark Evaluation](https://github.com/haritejameesala/Ecell_task_2_Hybrid_RAG_with_Evaluation)
+An end-to-end semantic retrieval system built over a multi-document technical corpus (NIST security standards, password policy, remote-access policy, Kubernetes troubleshooting docs). Ingests raw PDFs, auto-detects document type, and applies hybrid chunking (structural + semantic + recursive capping) before indexing **2,692 chunks / 232K tokens** with `BAAI/bge-large-en-v1.5` embeddings into a **hybrid FAISS (dense) + BM25 (sparse)** retriever. Answers are grounded with anti-hallucination guardrails — no outside knowledge, cited sources, refusal on unsupported queries — and served via FastAPI.
+
+Benchmarked 3 configurations with **DeepEval** across Context Relevance, Faithfulness, Answer Relevance, Latency, and Query Resolution Rate. The winning setup — **API + Cross-Encoder Reranking** — hit **1.00 faithfulness**, **0.93 answer relevance**, and the lowest latency (6.98s) of the three configs tested.
+<br/>`Python` · `LangChain` · `FAISS` · `BM25` · `HuggingFace Embeddings` · `Cross-Encoder Reranking` · `Groq / Ollama` · `FastAPI` · `DeepEval`
+
+### 🖼️ [Custom ResNet for CIFAR-10 — 96% Accuracy](https://github.com/haritejameesala/CIFAR_10_ResNet)
+A Residual Network built from scratch in PyTorch (custom residual blocks, skip connections, batch norm) and trained on CIFAR-10 (60K images, 10 classes) — reaching **96% test accuracy**. The pipeline covers data augmentation, training/validation curves, model checkpointing, and full evaluation: confusion matrix, per-class accuracy, precision/recall/F1 classification report, and sample-prediction visualizations.
+<br/>`Python` · `PyTorch` · `Custom ResNet` · `Computer Vision` · `Scikit-learn`
+
+### 🤖 [AI-Powered CRM Platform](https://github.com/haritejameesala/E-Cell_AI_CRM_Platform)
+A full-stack CRM system with an AI support agent layered on top of real customer data — not a toy demo. Built with **FastAPI + SQLAlchemy/MySQL** for the backend, a **LangGraph** workflow that deterministically routes factual questions straight to SQL (avoiding unnecessary LLM calls and hallucination) while reasoning questions go through **Ollama/Llama 3** with full CRM context injected. Ships a **Streamlit + Plotly** analytics dashboard covering HEART metrics (Happiness, Engagement, Adoption, Retention, Task Success), cohort/retention/churn analysis, SLA breach tracking, and an agent leaderboard — plus a role-based auth layer (Admin/Supervisor/Agent/Analytics tokens) and JSON/PDF report exports.
+<br/>`Python` · `FastAPI` · `SQLAlchemy` · `MySQL` · `LangGraph` · `Ollama / Llama 3` · `Streamlit` · `Plotly` · `Composio`
 
 ### 📊 [SEC 10-K Filing Risk Classifier](https://github.com/haritejameesala/sec-10k-risk-classification)
 An end-to-end NLP pipeline that reads real SEC 10-K corporate filings and classifies their disclosed risk factors into risk-severity levels. Includes custom text feature engineering, a tuned CatBoost classifier, a full evaluation pipeline (precision/recall/F1, confusion matrices), and a FastAPI service for serving predictions.
