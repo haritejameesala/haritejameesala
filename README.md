@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2563EB&height=220&section=header&text=Hariteja%20Meesala&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Machine%20Learning%20Engineer%20%7C%20NLP%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG%20Systems&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2563EB&height=220&section=header&text=Meesala%20Hariteja&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Machine%20Learning%20Engineer%20%7C%20NLP%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG%20Systems&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=6D28D9&center=true&vCenter=true&width=850&lines=Building+end-to-end+AI+applications;NLP+%E2%80%A2+LLMs+%E2%80%A2+RAG+Pipelines+%E2%80%A2+Production+ML;B.Tech+CSE+%40+NIT+Tiruchirappalli;Turning+raw+data+into+intelligent+systems" alt="Typing SVG" />
 
