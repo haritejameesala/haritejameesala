@@ -2,86 +2,138 @@
 
 <p align="center">
   <strong>Meesala Hariteja</strong><br/>
-  <code>NIT Tiruchirappalli · Computer Science & Engineering · Applied AI & Systems</code>
+  <code>CSE @ NIT Tiruchirappalli · Applied AI · Agentic Systems · Backend Engineering</code>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/haritejameesala"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:haritejameesala@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c83c004e-1370-4756-88e5-4071de797088/dgdq8br-09cc7ad6-a021-47a5-b0e0-917b12b0f7a7.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jODNjMDA0ZS0xMzcwLTQ3NTYtODhlNS00MDcxZGU3OTcwODgvZGdkcThici0wOWNjN2FkNi1hMDIxLTQ3YTUtYjBlMC05MTdiMTJiMGY3YTcuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3yEGMxxZrZ85d175HQnAxUyXsVi8Rl3gZ3nFe6RMsng" alt="Pixel-art coding animation by pixeljeff" width="100%"/>
+  <sub>Artwork: <a href="https://www.deviantart.com/pixeljeff/art/Coding-990517671">Coding</a> by <a href="https://www.deviantart.com/pixeljeff">pixeljeff</a> · DeviantArt</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/haritejameesala"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:haritejameesala@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/haritejameesala"><img src="https://komarev.com/ghpvc/?username=haritejameesala&label=Profile%20views&color=245B60&style=flat-square" alt="Profile views"/></a>
 </p>
 
-## `> whoami` · About
+---
 
-I'm a Computer Science and Engineering undergraduate at **NIT Tiruchirappalli** interested in building useful AI systems and the software infrastructure around them.
+## `> whoami`
 
-Most of my work sits at the intersection of **LLM applications, retrieval systems, machine learning, backend engineering, and agentic workflows**. I enjoy taking a problem from data and model experimentation through API design, persistence, evaluation, and deployment.
+I'm a Computer Science and Engineering undergraduate at **NIT Tiruchirappalli** interested in building AI-powered products and the engineering systems that make them useful.
 
-Currently exploring reliable AI agents, operational memory, multi-agent investigation, and production-minded full-stack systems.
+I work across **LLM applications, retrieval-augmented generation, agentic workflows, machine learning, and backend development**. I like going beyond a model or a demo: designing the data flow, APIs, persistence, evaluation, verification, and deployment that turn an idea into a working system.
 
-## `> ls projects` · Selected work
+**What I care about:** reliable AI, evidence-backed decisions, useful developer tools, and clean engineering.
 
-| Project | What it does |
+## `> ls ~/projects`
+
+A selection of projects that represent the areas I have been building in. The repositories contain implementation details, setup instructions, and architecture notes.
+
+### AI systems & agentic workflows
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/haritejameesala/Tracelens_AI">TraceLens AI</a></h3>
+      <p><a href="https://tracelens-frontend-production.up.railway.app">Live demo</a> · <a href="https://tracelensai-production.up.railway.app/docs">API docs</a></p>
+      <p>An SRE investigation platform that turns confirmed incident outcomes into reusable operational memory. A LangGraph investigation team uses a Lead investigator and independent challengers; a deterministic verifier then checks historical remediation assumptions against current architecture and evidence.</p>
+      <p><sub>Python · FastAPI · LangGraph · Hindsight · PostgreSQL · React · TypeScript · Railway</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/haritejameesala/Hybrid_RAG_with_Evaluation">Hybrid RAG & Evaluation</a></h3>
+      <p>A document QA pipeline combining dense and sparse retrieval, metadata filtering, cross-encoder reranking, and grounded answer generation. Evaluated with DeepEval across context relevance, faithfulness, answer relevance, latency, and query resolution.</p>
+      <p><sub>Python · LangChain · FAISS · BM25 · Hugging Face · Cross-Encoder · FastAPI · DeepEval</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/haritejameesala/B2B-Opportunity-Intelligence-System">B2B Opportunity Intelligence</a></h3>
+      <p>An evidence-first research workflow that analyses company signals from website content and relevant news, validates source citations, and calculates a deterministic opportunity score. Uses a local Ollama model for signal classification.</p>
+      <p><sub>Python · Ollama · Llama 3.1 · Research automation · Evidence validation</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/haritejameesala/AskMyPDF">AskMyPDF</a></h3>
+      <p>A multi-notebook PDF question-answering app. Upload research papers, build FAISS indexes, retrieve relevant passages with Hugging Face embeddings, and generate source-aware answers.</p>
+      <p><sub>Python · FastAPI · LangChain · FAISS · Hugging Face · Groq</sub></p>
+    </td>
+  </tr>
+</table>
+
+### Full-stack applications
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/haritejameesala/MEDNEX">MEDNEX</a></h3>
+      <p>A role-based clinical workspace spanning patient registration, hospital administration, doctors, visits, prescriptions, and medical documents. Includes permission-aware AI-assisted record review and retrieval integrations.</p>
+      <p><sub>FastAPI · React · PostgreSQL · SQLAlchemy · Qdrant · Redis</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/haritejameesala/AI_CRM_Platform">AI CRM Platform</a></h3>
+      <p>A practical CRM demo for customers, support tickets, interactions, AI-assisted responses, cohort analysis, churn scoring, and service analytics. Factual ticket routing is separated from LLM-assisted reasoning.</p>
+      <p><sub>Python · FastAPI · LangGraph · MySQL · Ollama · Streamlit · Plotly</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/haritejameesala/AURA">AURA</a></h3>
+      <p>An AI-powered 3D virtual companion exploring avatar-based interaction, VRM runtime integration, facial expressions, and motion.</p>
+      <p><sub>React · Three.js · VRM · JavaScript</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/haritejameesala/n8n-job-internship-tracker">Job & Internship Tracker</a></h3>
+      <p>An n8n workflow that checks public job listings, filters and scores opportunities against configurable keywords, and emails matching roles on a schedule.</p>
+      <p><sub>n8n · Workflow automation · REST API · Email</sub></p>
+    </td>
+  </tr>
+</table>
+
+### Machine learning, computer vision & algorithms
+
+| Project | What I explored |
 | --- | --- |
-| [TraceLens AI](https://github.com/haritejameesala/Tracelens_AI) | An SRE investigation system that learns from confirmed incident outcomes. Uses LangGraph investigators and independent challengers, scoped operational memory with Hindsight, temporal architecture history, and a deterministic verifier to check whether a historical remediation still fits current system evidence. |
-| [MEDNEX](https://github.com/haritejameesala/MEDNEX) | A role-based clinical workspace for patient registration, hospital operations, visits, prescriptions, document management, and permission-aware AI-assisted record review. |
-| [Hybrid RAG with Evaluation](https://github.com/haritejameesala/Hybrid_RAG_with_Evaluation) | A document question-answering pipeline combining FAISS dense retrieval, BM25 sparse retrieval, metadata filtering, cross-encoder reranking, grounded generation, and DeepEval benchmarking. |
-| [AI CRM Platform](https://github.com/haritejameesala/AI_CRM_Platform) | A CRM-oriented application exploring AI-assisted customer operations, workflow automation, and analytics. |
-| [AURA](https://github.com/haritejameesala/AURA) | An AI-powered 3D virtual companion built around a VRM avatar runtime and natural avatar interaction. |
-| [SEC 10-K Risk Classification](https://github.com/haritejameesala/sec-10k-risk-classification) | An NLP/ML pipeline for classifying risk disclosures in corporate SEC 10-K filings. |
-| [B2B Opportunity Intelligence](https://github.com/haritejameesala/B2B-Opportunity-Intelligence-System) | A project focused on structuring and surfacing intelligence for B2B opportunities. |
-| [RouteCraft VRP](https://github.com/haritejameesala/RouteCraft-VRP) | An optimization-focused project for vehicle routing problem workflows. |
-| [AskMyPDF](https://github.com/haritejameesala/AskMyPDF) | A retrieval-augmented application for asking questions over PDF documents. |
-| [Maze Solver Robotics](https://github.com/haritejameesala/maze-solver-robotics) | A robotics project centered on maze-solving logic and navigation. |
-| [CIFAR-10 ResNet](https://github.com/haritejameesala/CIFAR_10_ResNet) | A custom residual-network implementation in PyTorch for image classification. |
-| [HUB](https://github.com/haritejameesala/HUB) | A collaborative DSA tracking and learning-hub project. |
+| [SEC 10-K Risk Classification](https://github.com/haritejameesala/sec-10k-risk-classification) | NLP and supervised classification of risk disclosures in corporate filings, with feature engineering and model evaluation. |
+| [CIFAR-10 ResNet](https://github.com/haritejameesala/CIFAR_10_ResNet) | Building a residual neural network in PyTorch, including residual blocks, training, validation, and classification analysis. |
+| [Maze Solver Robotics](https://github.com/haritejameesala/maze-solver-robotics) | OpenCV-based maze path extraction, skeletonization, coordinate transformation, path smoothing, and inverse kinematics. |
+| [RouteCraft VRP](https://github.com/haritejameesala/RouteCraft-VRP) | A multi-depot vehicle-routing desktop application using Java, C++17, JNI, route construction heuristics, and 2-opt optimization. |
 
-## `> ls stack` · Technologies
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,sql" alt="Python, C++, JavaScript, TypeScript and SQL" />
-</p>
-
-### AI / Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="PyTorch and scikit-learn" />
-</p>
-
-Python · PyTorch · Scikit-learn · Hugging Face · NLP · Deep Learning · LangChain · LangGraph · RAG · FAISS · ChromaDB · Qdrant · BM25 · Cross-Encoder Reranking · Ollama
-
-### Backend, Data & Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql,redis,docker,git,github" alt="FastAPI, PostgreSQL, MySQL, Redis, Docker, Git and GitHub" />
-</p>
-
-FastAPI · REST APIs · PostgreSQL · MySQL · SQLAlchemy · Alembic · Redis · Docker · Docker Compose · GitHub Actions
-
-### Frontend & Deployment
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind,vite,vercel,linux" alt="React, Next.js, TypeScript, Tailwind CSS, Vite, Vercel and Linux" />
-</p>
-
-React · Next.js · TypeScript · Tailwind CSS · Vite · Streamlit · Railway · Linux / WSL
-
-## `> currently` · Areas I'm exploring
-
-- Agentic workflows: planning, tool use, multi-agent coordination, and verification.
-- Long-term memory for AI systems: retention, retrieval, provenance, and correction.
-- Reliable RAG: hybrid retrieval, reranking, evaluation, and grounded responses.
-- Backend engineering: API design, data modeling, testing, observability, and deployment.
-- Applied ML: deep learning, NLP, and model evaluation.
-
-## `> contact` · Find me online
+## `> ls ~/toolbox`
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/haritejameesala"><img src="https://skillicons.dev/icons?i=linkedin" width="36" alt="LinkedIn"/></a>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nextjs,tailwind,fastapi,pytorch,postgres,mysql,redis,docker,git,github,linux,vite" alt="Languages and technologies"/>
+</p>
+
+| Area | Tools and concepts |
+| --- | --- |
+| **Languages** | Python, C++, JavaScript, TypeScript, SQL |
+| **AI / ML** | PyTorch, Scikit-learn, Hugging Face, NLP, Deep Learning |
+| **LLM engineering** | LangChain, LangGraph, RAG, FAISS, ChromaDB, Qdrant, BM25, reranking, Ollama |
+| **Backend & data** | FastAPI, REST APIs, PostgreSQL, MySQL, SQLAlchemy, Alembic, Redis |
+| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, Vite, Streamlit |
+| **Engineering** | Docker, Docker Compose, Git, GitHub Actions, Linux / WSL, Railway |
+
+## `> cat current_interests.txt`
+
+- **Agentic systems:** tool use, multi-agent workflows, memory, planning, and independent verification.
+- **Reliable RAG:** retrieval quality, reranking, evaluation, provenance, and grounded responses.
+- **Production engineering:** API design, persistence, testing, observability, and deployment.
+- **Applied ML:** deep learning, NLP, computer vision, and model evaluation.
+
+## `> contact --find-me`
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/haritejameesala"><img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn"/></a>
   &nbsp;&nbsp;
-  <a href="mailto:haritejameesala@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="36" alt="Email"/></a>
+  <a href="mailto:haritejameesala@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="38" alt="Email"/></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/haritejameesala"><img src="https://skillicons.dev/icons?i=github" width="36" alt="GitHub"/></a>
+  <a href="https://github.com/haritejameesala"><img src="https://skillicons.dev/icons?i=github" width="38" alt="GitHub"/></a>
 </p>
 
 <p align="center">
-  <sub>Building practical AI systems, one experiment and one commit at a time.</sub>
+  <a href="https://github.com/haritejameesala">github.com/haritejameesala</a> ·
+  <a href="https://www.linkedin.com/in/haritejameesala">LinkedIn</a> ·
+  <a href="mailto:haritejameesala@gmail.com">haritejameesala@gmail.com</a>
 </p>
+
+<p align="center"><sub>Curious about systems. Serious about building them.</sub></p>
